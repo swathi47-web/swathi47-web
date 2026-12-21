@@ -144,22 +144,9 @@ A computer vision application for real-time object detection.
 | Sand Space Technologies | Data Science |
 | Edubot Technologies | MERN Stack Development |
 
----
 
-## 📊 GitHub Statistics
 
-<p align="center">
-  <img height="165"
-  src="https://github-readme-stats.vercel.app/api?username=swathi47-web&show_icons=true&theme=transparent&hide_border=true" />
-  <img height="165"
-  src="https://github-readme-stats.vercel.app/api/top-langs/?username=swathi47-web&layout=compact&theme=transparent&hide_border=true" />
-</p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=swathi47-web&theme=transparent&hide_border=true" />
-</p>
-
----
 
 ## 🤝 Connect With Me
 
